@@ -1,0 +1,35 @@
+body{
+    background-color: rgb(228, 218, 218);
+}
+#hero_section{
+    background-image: url(./image/BG\ Food.webp);
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 70vh;
+}
+#heading {
+    color: aqua;
+    text-shadow: 1px 3px 3px orange;
+    -webkit-text-stroke: 1px;
+    -webkit-text-fill-color: blueviolet;
+    text-align: center;
+}
+.row{
+    padding: 10px;
+    margin: 10px;
+}
+.vop{
+    padding: 5px;
+    margin: 5px;
+}.zop{
+    background-color: white;
+    padding: 10px;
+
+}
+.zop:hover{
+    background-color: lightblue;
+    color: red;
+    padding: 5px;
+}
